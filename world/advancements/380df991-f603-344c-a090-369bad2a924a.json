@@ -1,0 +1,20 @@
+{
+  "cfm:root": {
+    "criteria": {
+      "tick": "2026-11-29 20:02:06 +0100"
+    },
+    "done": true
+  },
+  "cfm:install": {
+    "criteria": {
+      "tick": "2026-11-29 20:02:06 +0100"
+    },
+    "done": true
+  },
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "forest": "2026-11-29 20:02:06 +0100"
+    },
+    "done": false
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "help": "Fill in a site's name and itu, and each station's name, then save. The server applies them within about 10 seconds (or at once with /fmradio reload). Blank values are left alone. Don't change the numbers or the mc-... ids: they are permanent. New sites and stations are added here automatically.",
+  "sites": {
+    "2": {
+      "name": "Minecraftius",
+      "itu": "",
+      "x": 36,
+      "z": 202,
+      "stations": {
+        "mc-7847aa2c8146": {
+          "station": "bleeFM",
+          "freq": "100 FM",
+          "ps": "bleeFM  ",
+          "kind": "transmitter",
+          "block": "40 -708 201"
+        }
+      }
+    },
+    "3": {
+      "name": "Minecraftius",
+      "itu": "",
+      "x": 36,
+      "z": 206,
+      "stations": {
+        "mc-70eade09aea3": {
+          "station": "DAB+ Mux5",
+          "freq": "6A DAB",
+          "ps": "",
+          "kind": "dab"
+        }
+      }
+    },
+    "4": {
+      "name": "Minecraftius",
+      "itu": "",
+      "x": 40,
+      "z": 201,
+      "stations": {
+        "mc-cd2a3ceda9e9": {
+          "station": "bleefm",
+          "freq": "105 FM",
+          "ps": "bleeFM  ",
+          "kind": "transmitter",
+          "block": "40 -196 201"
+        }
+      }
+    },
+    "5": {
+      "name": "Minecraftius",
+      "itu": "",
+      "x": 833,
+      "z": 196,
+      "stations": {
+        "mc-d2694ec92865": {
+          "station": "bleeFM relay",
+          "freq": "100 FM",
+          "ps": "bleeFM  ",
+          "kind": "transmitter",
+          "block": "835 -448 196"
+        }
+      }
+    }
+  }
+}
